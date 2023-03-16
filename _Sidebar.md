@@ -9,10 +9,9 @@
     - [Call an External Service](Get-Started-And-Create-Your-First-Plug-In#call-an-external-service)
     - [Connect to a Salesforce Org](Get-Started-And-Create-Your-First-Plug-In#connect-to-a-salesforce-org)
   - [Next Steps](Get-Started-And-Create-Your-First-Plug-In#next-steps)
-
 - [Design Guidelines](Design-Guidelines)
   - [Command Structure](Design-Guidelines-Command-Structure)
-  
+  - Updated :point-up:
   - [Naming](Design-Guidelines-Naming)
   - [Design Your Plugin](Design-Your-Plugin)
   - [Topic and Command Guidelines](Design-Your-Plugin#topic-and-command-guidelines)
@@ -20,8 +19,6 @@
   - [Guidelines for Implementing Interactivity](Design-Your-Plugin#guidelines-for-implementing-interactivity)
   - [Argument Guidelines](Design-Your-Plugin#argument-guidelines)
   - [General Naming Guidelines](Design-Your-Plugin#general-naming-guidelines)
-
-
 - [Code Your Plugin](Code-Your-Plug-In)
   - [Generate Stuff](Code-Your-Plug-In#generate-stuff)
   - [Yarn Scripts](Code-Your-Plug-In#yarn-scripts)
