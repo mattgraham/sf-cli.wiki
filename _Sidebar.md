@@ -12,13 +12,12 @@
 
 - [Design Guidelines](Design-Guidelines)
   - [Command Structure](Design-Guidelines-Command-Structure)
-  - [Topics](Design-Guidelines-Command-Structure#Topics)
-  - [Actions](Design-Guidelines-Command-Structure#Actions)
-  - [Resources](Design-Guidelines-Command-Structure#Resources)
+  - [Topic](Design-Guidelines-Command-Structure#Topic)
+  - [Action](Design-Guidelines-Command-Structure#Action)
+  - [Resource](Design-Guidelines-Command-Structure#Resource)
   - [Flags](Design-Guidelines-Command-Structure#Flags)
+  - [Command Patterns](Design-Guidelines-Command-Patterns)
 
-
-  - [Naming](Design-Guidelines-Naming)
 
   - [Guidelines for Implementing Interactivity](Design-Your-Plugin#guidelines-for-implementing-interactivity)
   - [Argument Guidelines](Design-Your-Plugin#argument-guidelines)

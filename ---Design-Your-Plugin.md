@@ -1,6 +1,4 @@
-Carefully design your commands and flags so your users quickly understand how they work. 
 
-Also take time to plan your naming strategy. To reduce cognitive load for your users, we recommend that all plugins follow our core plugin style guidelines. That way, your users don't need to learn a new naming system each time they adopt a new plugin.
 
 # Command Structure
 
@@ -12,19 +10,6 @@ prompt> sf [topics] command [flags]
 
 
 
-
-## Topic and Command Naming
-
-* Topic names are singular.
-* Topic and command names are lowercase.
-* Topic and command names generally don’t have hyphens. Use a hyphen only if it’s a natural part of the name and not using it adds confusion.
-* The core Salesforce CLI commands typically use these standard command names where appropriate:
-    * `create`, `update`, `insert`, `upsert`, `delete`: Standard CRUD verbs
-    * `get`, `set`, `unset`: For variables (config, environment) 
-    * `describe`: Describe an object, etc. 
-    * `list`: Outputs single column of data or name/value pairs
-    * `display`:  Outputs more extensive information, such as multiple tables, long text, etc.
-    * `run`, `execute`:  You _run_ tests, but _execute_ code. 
 
 # Flag Guidelines
 
