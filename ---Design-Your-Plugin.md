@@ -10,19 +10,8 @@ The [core Salesforce-provided commands](https://developer.salesforce.com/docs/at
 prompt> sf [topics] command [flags]
 ```
 
-For example:
-```
-prompt> sf login    // command without a topic
-prompt> sf deploy metadata   // command within a topic
-prompt> sf generate metadata sobject   // command with both a top-level topic and subtopic
-prompt> sf deploy metadata --metadata CustomObject --metadata ApexClass --test-level RunLocalTests
-prompt> sf deploy metadata -m CustomObject -m ApexClass -l RunLocalTests 
-```
-The last two examples above are equivalent and show how to use long and short flag names.
 
-# Topic and Command Guidelines
 
-Minimize the levels of subtopic nesting. The more nesting, the more difficult it is for the user.  A good rule of thumb is that a topic or subtopic should have between 5 - 8 child subtopics or commands (combined). 
 
 ## Topic and Command Naming
 
