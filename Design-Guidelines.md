@@ -7,5 +7,6 @@ we recommend that all plugins follow our core plugin style guidelines. That way,
 - [Action](Design-Guidelines-Command-Structure#Action)
 - [Resource](Design-Guidelines-Command-Structure#Resource)
 - [Flags](Design-Guidelines-Command-Structure#Flags)
+- [Flags](Design-Guidelines-Command-Structure#Arguments)
 - [Command Patterns](Design-Guidelines-Command-Patterns)
-- [Designing for Interactivity](Design-Guidelines-Interactivity)
+- [Interactivity](Design-Guidelines-Interactivity)

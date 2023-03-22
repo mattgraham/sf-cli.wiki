@@ -1,4 +1,4 @@
-The standard grammatical structure for an sf cli command is 
+The standard grammatical structure for the [core Salesforce-provided commands](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_unified.htm) is:
 
 ```<topic> <action> <resource> [flags]```
 
@@ -6,11 +6,26 @@ Each of these taxonomical elements has its own rules but in all cases, the most 
 
 Minimize the levels of subtopic nesting. The more nesting, the more difficult it is for the user.  A good rule of thumb is that a topic or subtopic should have between 5 - 8 child subtopics or commands (combined). 
 
+In addition to the specific naming guidelines for commands and flags already described, core Salesforce CLI commands follow these general naming guidelines.  
+
+* Be consistent.
+  * Especially across commands in the same topic.
+  * Use common Salesforce, software development, and CLI terms.
+* Be descriptive.
+  - Command and flag names should provide insight on their functionality or intent.
+  - Names should be expressive and identifying without being wordy.
+  - Avoid names that are unique, terse, slang, clever, or “cute”.
+  - Abbreviate only when necessary, such as:
+    - When a term is exceptionally long or the short name is more common than the long name. 
+    - The abbreviation is a common, well-known Salesforce term, such as org.
+  - Consider Salesforce newbies and non-native English speakers and use simple and direct naming.
+* Respect the user's intuition.
+* Names should be predictable and memorable.
+* Tailor to your user and their role: Salesforce admin or developer, ISV, subscriber, or even general DevOps with no Salesforce experience.
+
 ### Command General Guidelines
 
 * Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.
-
-
 
 # Topics
 The top level topic is a collection or “bucket” of commands within the Salesforce CLI. Topics are **nouns** that focus on a single product, Salesforce concept or feature. We recommend you use the most specific possible noun to cover the anticipated scope of the plugin, but this is not a fixed rule.  
@@ -138,3 +153,7 @@ Finally, these are reserved flag names:
 - `--help` and `-h`
 - `--version` and `-v`
 - `--json`
+
+# Argument Guidelines
+
+The core Salesforce CLI commands avoid the usage of positional arguments and instead opt for flags, which are more specific and don't depend on the user providing them in the correct order.
