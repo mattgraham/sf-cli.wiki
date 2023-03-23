@@ -8,6 +8,18 @@ It is our vision that interactions with our CLI commands should, “just make se
 
 It is our recommendation that all plugins follow our core plugin style guidelines and if you hope to be bundled with core SF, it is our requirement. Your users don't need to learn a new naming system each time they adopt a new plugin. This document will help with naming, command structure best practices, flags, and more.
 
+# Command Structure
+
+The standard grammatical structure for the [core Salesforce-provided commands](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_unified.htm) is:
+
+```<topic> <action> <resource> [flags]```
+
+Each of these taxonomical elements has its own rules but in all cases, the most important rule is that the command structure feels consistent: break other rules if needed to achieve that goal.
+
+### Command General Guidelines
+
+* Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.
+
 In addition to the specific naming guidelines for topics, commands and flags, core Salesforce CLI commands follow these general guidelines.  
 
 ## Be Consistent
@@ -26,15 +38,3 @@ In addition to the specific naming guidelines for topics, commands and flags, co
 * Names should be expressive and identifying while being concise.
 * Avoid names that are non-industry standard, unique, terse, slang, clever, or “cute”.
 * Abbreviate only when necessary (unless already industry-standard)
-
-# Command Structure
-
-The standard grammatical structure for the [core Salesforce-provided commands](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_unified.htm) is:
-
-```<topic> <action> <resource> [flags]```
-
-Each of these taxonomical elements has its own rules but in all cases, the most important rule is that the command structure feels consistent: break other rules if needed to achieve that goal.
-
-### Command General Guidelines
-
-* Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.
