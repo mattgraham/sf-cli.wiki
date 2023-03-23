@@ -1,5 +1,3 @@
-# Designing for Interactivity
-
 The base `Sf` command class exposes a [`prompt` method](https://salesforcecli.github.io/sf-plugins-core/classes/sfcommand.html#prompt) that allows you to prompt users for information.
 
 Interactive commands are a powerful way to develop a great experience for your users. But keep these general guidelines in mind when implementing prompts.
