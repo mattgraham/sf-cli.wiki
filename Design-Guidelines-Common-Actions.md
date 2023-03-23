@@ -18,8 +18,6 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`retrieve`|Retrieve local source code from an environment|
 |`run`|You _run_ tests, but _execute_ code. |
 |`execute`|You _run_ tests, but _execute_ code. |
-
-**Words still to add/consider**
 |`alias`||
 |`tail`||
 |`test`||
