@@ -20,19 +20,19 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`execute`|You _run_ tests, but _execute_ code. |
 
 **Words still to add/consider**
-alias
-tail
-test
-log
-publish
-resume
-export
-import
-query
-report
-validate
-open
-login
-logout
-package
-promote
+|`alias`||
+|`tail`||
+|`test`||
+|`log`||
+|`publish`||
+|`resume`||
+|`export`||
+|`import`||
+|`query`||
+|`report`||
+|`validate`||
+|`open`||
+|`login`||
+|`logout`||
+|`package`||
+|`promote`||
