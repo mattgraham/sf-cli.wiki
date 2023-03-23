@@ -135,6 +135,6 @@ Finally, these are reserved flag names:
 - `--version` and `-v`
 - `--json`
 
-# Argument Guidelines
+# Arguments
 
 The core Salesforce CLI commands avoid the usage of positional arguments and instead opt for flags, which are more specific and don't depend on the user providing them in the correct order.
