@@ -16,11 +16,9 @@ The standard grammatical structure for the [core Salesforce-provided commands](h
 
 Each of these taxonomical elements has its own rules but in all cases, the most important rule is that the command structure feels consistent: break other rules if needed to achieve that goal.
 
-### Command General Guidelines
+### General Guidelines
 
-* Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.
-
-In addition to the specific naming guidelines for topics, commands and flags, core Salesforce CLI commands follow these general guidelines.  
+In addition to the specific naming guidelines for topics, commands and flags details to follow, core Salesforce CLI commands follow these general guidelines.  
 
 ## Be Consistent
 * We have developed a common language around Salesforce software development, and CLI terms to help lower the bar to software development. 
@@ -30,6 +28,7 @@ In addition to the specific naming guidelines for topics, commands and flags, co
 * The user should have not have to search redit to understand what an action or resource is.
 
 ## Prefer the human
+* Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.
 * Although it is important to consider the numerous scripts written to complete tasks we have chosen to prefer the developer and their work flows first.
 * Consider all users and their roles: Salesforce admin or developer, ISV, subscriber, or even general DevOps with no Salesforce experience.
 
