@@ -1,4 +1,3 @@
-# Actions
 Actions define tasks in the developer workflow. They can either act on a topic or subtopic. It is important that actions are as consistent as possible even across topics. For example, sf apex create class and sf lightning create class or sf project deploy and sf slack-app deploy. In this example, the topic and possibly even the resources and flags may change but the command is the same. 
 
 For this reason, we created a list of commonly used actions are listed here: [sf  command common actions](Design-Guidelines-Common-Actions). 

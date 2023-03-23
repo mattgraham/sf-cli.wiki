@@ -1,4 +1,3 @@
-# Flags 
 Flags–sometimes called options–provide specific values for a single execution of the command. 
 
 We highly discourage flags that branch the behavior of the command based on a value. For simplicity and ease of use, every command should perform one distinct task. The command's flags can modify how that task executes, but the flags shouldn't change the command's fundamental nature.

@@ -10,7 +10,7 @@
     - [Connect to a Salesforce Org](Get-Started-And-Create-Your-First-Plug-In#connect-to-a-salesforce-org)
   - [Next Steps](Get-Started-And-Create-Your-First-Plug-In#next-steps)
 - [Design Guidelines](Design-Guidelines)
-  - [Command Structure](Design-Guidelines-Command-Structure)
+  - [Command Structure](Design-Guidelines#Command-Structure)
   - [Topics](Design-Guidelines-Command-Topics)
   - [Actions](Design-Guidelines-Command-Actions)
   - [Resources](Design-Guidelines-Command-Resources)

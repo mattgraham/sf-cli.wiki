@@ -27,12 +27,14 @@ In addition to the specific naming guidelines for topics, commands and flags, co
 * Avoid names that are non-industry standard, unique, terse, slang, clever, or “cute”.
 * Abbreviate only when necessary (unless already industry-standard)
 
-### Detiled Design Guidelines
-- [Command Structure](Design-Guidelines-Command-Structure)
-- [Topic](Design-Guidelines-Command-Structure#Topic)
-- [Action](Design-Guidelines-Command-Structure#Action)
-- [Resource](Design-Guidelines-Command-Structure#Resource)
-- [Flags](Design-Guidelines-Command-Structure#Flags)
-- [Flags](Design-Guidelines-Command-Structure#Arguments)
-- [Command Patterns](Design-Guidelines-Command-Patterns)
-- [Interactivity](Design-Guidelines-Interactivity)
+# Command Structure
+
+The standard grammatical structure for the [core Salesforce-provided commands](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_unified.htm) is:
+
+```<topic> <action> <resource> [flags]```
+
+Each of these taxonomical elements has its own rules but in all cases, the most important rule is that the command structure feels consistent: break other rules if needed to achieve that goal.
+
+### Command General Guidelines
+
+* Commands should be humanly comprehensible. The general user should understand what will happen by reading the command.

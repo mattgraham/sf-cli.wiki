@@ -1,4 +1,3 @@
-# Topics
 The top level topic is a collection or “bucket” of commands within the Salesforce CLI. Topics are **nouns** that focus on a single product, Salesforce concept or feature. We recommend you use the most specific possible noun to cover the anticipated scope of the plugin, but this is not a fixed rule.  
 
 ### Guidelines
