@@ -1,7 +1,7 @@
 This is a growing list of core Salesforce CLI actions. The more unified we can be with this vocabulary the more consisent the CLI will feel to the end user.
 
 | Action | Description |
-| --- | --- |
+| :--- |:--- |
 |`generate`|Generate file/folder scaffolding on the local machine. ie `sf apex generate class`|
 |`create`|Create a new resource externally on the server. |
 |`delete`|Delete a resource externally on the server.|
