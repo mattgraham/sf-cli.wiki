@@ -1,4 +1,4 @@
-# sf command common actions
+This is a growing list of core Salesforce CLI actions. The more unified we can be with this vocabulary the more consisent the CLI will feel to the end user.
 
 **```create```** Create a new resource externally on the server.
 

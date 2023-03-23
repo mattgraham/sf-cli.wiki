@@ -1,5 +1,3 @@
-# Patterns
-
 - `--async` Flag for events that are long running and happening on server level.  
     - Example: ``` sf env create sandbox --async ```
     - Example: `sf data query --async`
