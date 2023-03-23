@@ -10,16 +10,16 @@ It is our recommendation that all plugins follow our core plugin style guideline
 
 In addition to the specific naming guidelines for topics, commands and flags, core Salesforce CLI commands follow these general guidelines.  
 
-* Be Consistent
+* **Be Consistent**
     * We have developed a common language around Salesforce software development, and CLI terms to help lower the bar to software development. 
     * We will use industry-standard terms and concepts as to unify developers everywhere. 
 
-* Names should be predictable, human understandable and memorable
+* **Names should be predictable, human understandable and memorable**
     * The user should have not have to search redit to understand what an action or resource is.
-* Prefer the human
+* **Prefer the human**
     * Although it is important to consider the numerous scripts written to complete tasks we have chosen to prefer the developer and their work flows first.
     * Consider all users and their roles: Salesforce admin or developer, ISV, subscriber, or even general DevOps with no Salesforce experience.
-* Be descriptive
+* **Be descriptive**
     * Commands and flag names should provide insight into their functionality or intent.
     * Names should be expressive and identifying while being concise.
     * Avoid names that are non-industry standard, unique, terse, slang, clever, or “cute”.
