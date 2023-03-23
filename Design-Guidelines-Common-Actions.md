@@ -2,10 +2,9 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 
 | Action | Description |
 | --- | --- |
+|`generate`| Generate file/folder scaffolding on the local machine. ie `sf apex generate class`|
 | `create` | Create a new resource externally on the server. |
-
-**```delete```** Delete a resource externally on the server.
-**```generate```** Generate file/folder scaffolding on the local machine. ie `sf apex generate class`
+|`delete`|Delete a resource externally on the server.|
 
 **`deploy`** Deploy local source code to an environment
 **`retrieve`** Retrieve local source code from an environment
