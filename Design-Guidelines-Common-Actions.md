@@ -7,7 +7,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`delete`|Delete a resource externally on the server.|
 |`update`||
 |`insert`||
-|'upsert'||
+|`upsert`||
 |`get`||
 |`set`||
 |`unset`||
