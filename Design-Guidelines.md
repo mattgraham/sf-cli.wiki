@@ -1,5 +1,3 @@
-# SF Command Line Interface Guidelines
-
 An introduction to the new Salesforce CLI, and the whos, whats, and whys behind it. 
 
 The purpose of this document is to outline the high-level design principles and guidelines for the Salesforce CLI. The outcome will be a guide that will help you create a consistent, approachable, opinionated, and human-readable CLI in keeping with our Salesforce Developer Tools Principles.
