@@ -16,7 +16,7 @@
   - [Resources](Design-Guidelines-Command-Structure#Resources)
   - [Flags](Design-Guidelines-Command-Structure#Flags)
   - [Arguments](Design-Guidelines-Command-Structure#Arguments)
-  - [Commonly Used Actions](Design-Guidelines-Common-Actions)
+  - [Common Actions](Design-Guidelines-Common-Actions)
   - [Patterns](Design-Guidelines-Command-Patterns)
   - [Interactivity](Design-Guidelines-Interactivity)
 - [Code Your Plugin](Code-Your-Plug-In)
