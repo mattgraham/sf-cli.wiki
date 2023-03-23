@@ -27,6 +27,7 @@ In addition to the specific naming guidelines for topics, commands and flags, co
 * Avoid names that are non-industry standard, unique, terse, slang, clever, or “cute”.
 * Abbreviate only when necessary (unless already industry-standard)
 
+### Detiled Design Guidelines
 - [Command Structure](Design-Guidelines-Command-Structure)
 - [Topic](Design-Guidelines-Command-Structure#Topic)
 - [Action](Design-Guidelines-Command-Structure#Action)
