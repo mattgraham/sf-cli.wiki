@@ -8,7 +8,7 @@ It is our recommendation that all plugins follow our core plugin style guideline
 
 # Command Structure
 
-The standard grammatical structure for the [core Salesforce-provided commands](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference_unified.htm) is:
+The standard grammatical structure for a sf command is:
 
 ```<topic> <action> <resource> [flags]```
 
