@@ -3,12 +3,12 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 | Action | Description | Example |
 | :--- |:--- |:--- |
 |`alias`|||
-|`create`|Create a new resource externally on the server. ||
-|`delete`|Delete a resource externally on the server.||
-|`deploy`|Deploy local source code to an environment||
+|`create`|Create a new resource externally on the server. |`sf org create sandbox`|
+|`delete`|Delete a resource externally on the server.|`sf org delete scratch`|
+|`deploy`|Deploy local source code to an environment|`sf project deploy start`|
 |`describe`|Describe an object, etc.||
 |`display`|Outputs more extensive information, such as multiple tables, long text, etc.||
-|`execute`|You _run_ tests, but _execute_ code. ||
+|`execute`|You `run` tests, but `execute` code. ||
 |`export`|||
 |`generate`|Generate file/folder scaffolding on the local machine. |`sf apex generate class`|
 |`get`|||
@@ -26,7 +26,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`report`|||
 |`resume`|||
 |`retrieve`|Retrieve local source code from an environment||
-|`run`|You _run_ tests, but _execute_ code. ||
+|`run`|You `run` tests, but `execute` code. |`sf apex run test`|
 |`set`|||
 |`tail`|||
 |`test`|||
