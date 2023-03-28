@@ -31,5 +31,5 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`tail`|Stream log output|`sf org log tail`|
 |`unset`|Unset local or global configuration variables|`sf org alias unset`|
 |`update`|Get most recent version of resource|`sf plugins update`|
-|`upsert`|update an existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
+|`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
 |`validate`|Confirming something with remote data|`sf project deploy validate`|
