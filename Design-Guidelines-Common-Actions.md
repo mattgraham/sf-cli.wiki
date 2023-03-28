@@ -25,7 +25,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`query`|Execute a data store query.|`sf data query start`|
 |`report`|Check the status of a deploy operation.|`sf project deploy report`|
 |`resume`|Continue job previously started. (All jobs with resume will be given id)|`sf project deploy resume`|
-|`retrieve`|Retrieve local source code from an environment|`sf project retrieve resume`|
+|`retrieve`|Retrieve local source code from an environment|`sf project retrieve start`|
 |`run`|You `run` tests, but `execute` code. |`sf apex run test`|
 |`set`|Set local or global configuration variables|`sf org alias set`|
 |`tail`|Stream log output|`sf org log tail`|
