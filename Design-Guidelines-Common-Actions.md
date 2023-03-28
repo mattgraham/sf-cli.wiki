@@ -3,6 +3,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 | Action | Description | Example |
 | :--- |:--- |:--- |
 |`alias`|??We are treating this as a topic/subtopic more than an action|`sf org alias set`|
+|`clone`|Clone from remote server|`sf org clone sandbox`|
 |`create`|Create a new resource externally on the server. |`sf org create sandbox`|
 |`delete`|Delete a resource externally on the server.|`sf org delete scratch`|
 |`deploy`|Deploy local source code to an environment|`sf project deploy start`|
@@ -33,3 +34,18 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`update`|Get most recent version of resource|`sf plugins update`|
 |`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
 |`validate`|Confirming something with remote data|`sf project deploy validate`|
+|`which`|Show which plugin a command is in|`sf which ...`|
+
+### Do we still need
+| Action | Description | Example |
+| :--- |:--- |:--- |
+|`assign`|??|`org assign permset`|
+|`audit`|??|`dev audit messages `|
+|`convert`|??|`dev convert messages `|
+|`doctor`|??|``|
+|`inspect`|??|``|
+|`install`|??|``|
+|`link`|??Links a plugin into the CLI for development.|`sf plugin link...`|
+|`search`|??|``|
+|`store`|??|``|
+|`verify`|??|``|
