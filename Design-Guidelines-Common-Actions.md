@@ -3,6 +3,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 | Action | Description | Example |
 | :--- |:--- |:--- |
 |`alias`|??We are treating this as a topic/subtopic more than an action|`sf org alias set`|
+|`assign`|Associate something with user|`org assign permset`|
 |`clone`|Clone from remote server|`sf org clone sandbox`|
 |`create`|Create a new resource externally on the server. |`sf org create sandbox`|
 |`delete`|Delete a resource externally on the server.|`sf org delete scratch`|
@@ -15,12 +16,13 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`get`|Retrieve and display a single record.|`sf data get record`|
 |`import`|Import data into an org and or data store.|`sf data import tree`|
 |`insert`|??|`sf cmdt insert record`|
+|`install`|Adding external resource to local sf|`sf plugin install`|
+|`link`|Links an resource into the CLI for development.|`sf plugin link`|
 |`list`|Outputs single column of data or name/value pairs|`sf org list`|
 |`log`|Log output for an environment|`sf org log`|
 |`login`|Commands to log in to an environment|`sf org login web`|
 |`logout`|Commands to log out of an environment|`sf org logout`|
 |`open`|Open an environment in a web browser.|`sf org open`|
-|`package`|??|??|
 |`promote`|?? Advance resource in ... (pipeline/package..)|`sf package promote`|
 |`publish`|??Publish an Experience Builder site to make it live.|`sf community publish`|
 |`query`|Execute a data store query.|`sf data query start`|
@@ -31,6 +33,8 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`set`|Set local or global configuration variables|`sf org alias set`|
 |`tail`|Stream log output|`sf org log tail`|
 |`unset`|Unset local or global configuration variables|`sf org alias unset`|
+|`uninstall`|Removing external resource to local sf|`sf plugin uninstall`|
+|`unlink`|Unlinks an resource into the CLI for development.|`sf plugin unlink`|
 |`update`|Get most recent version of resource|`sf plugins update`|
 |`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
 |`validate`|Confirming something with remote data|`sf project deploy validate`|
@@ -39,13 +43,8 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 ### Do we still need
 | Action | Description | Example |
 | :--- |:--- |:--- |
-|`assign`|??|`org assign permset`|
 |`audit`|??|`dev audit messages `|
 |`convert`|??|`dev convert messages `|
-|`doctor`|??|``|
-|`inspect`|??|``|
-|`install`|??|``|
-|`link`|??Links a plugin into the CLI for development.|`sf plugin link...`|
-|`search`|??|``|
+|`inspect`|?? can we use display?|``|
 |`store`|??|``|
-|`verify`|??|``|
+|`verify`|?? Verify vs Validate|``|
