@@ -5,15 +5,15 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`alias`|||
 |`create`|Create a new resource externally on the server. ||
 |`delete`|Delete a resource externally on the server.||
-|`display`|Outputs more extensive information, such as multiple tables, long text, etc.||
-|`describe`|Describe an object, etc.||
 |`deploy`|Deploy local source code to an environment||
+|`describe`|Describe an object, etc.||
+|`display`|Outputs more extensive information, such as multiple tables, long text, etc.||
 |`execute`|You _run_ tests, but _execute_ code. ||
 |`export`|||
 |`generate`|Generate file/folder scaffolding on the local machine. |`sf apex generate class`|
 |`get`|||
-|`insert`|||
 |`import`|||
+|`insert`|||
 |`list`|Outputs single column of data or name/value pairs||
 |`log`|||
 |`login`|||
@@ -23,14 +23,14 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`promote`|||
 |`publish`|||
 |`query`|||
-|`resume`|||
 |`report`|||
+|`resume`|||
 |`retrieve`|Retrieve local source code from an environment||
 |`run`|You _run_ tests, but _execute_ code. ||
 |`set`|||
 |`tail`|||
 |`test`|||
-|`update`|||
 |`unset`|||
+|`update`|||
 |`upsert`|||
 |`validate`|||
