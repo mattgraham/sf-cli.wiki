@@ -38,7 +38,7 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`update`|Get most recent version of resource|`sf plugins update`|
 |`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
 |`validate`|Confirming something with remote data|`sf project deploy validate`|
-|`which`|Show which plugin a command is in|`sf which ...`|
+|`which`|??Show which resource version is installed and where|`sf plugin which`|
 
 ### Do we still need
 | Action | Description | Example |
