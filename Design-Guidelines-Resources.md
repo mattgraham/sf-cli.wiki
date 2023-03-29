@@ -1,4 +1,16 @@
-Resources are optional. Resources qualify the preceding action as needed.  For example, in the command `sf apex generate class` the resource class qualifies what the command apex topic will generate. In addition `sf org login jwt` the resource jwt is the login type.
+Resources are the qualifing noun that the action acts upon. Resources are optional and used only when necessary/ For example, in the command `sf apex generate class` the resource `class` qualifies what the command `apex generate` will generate. In addition `sf org login jwt` the resource `jwt` is the qualifying type of login that will take place.
+
+Often times when left out a prompt will request the missing (if needed) resource. For example that same command,
+
+```
+$ sf org login
+$ Which of these commands do you mean (Use arrow keys)
+͕→ org login access-token     Authorize an org using an existing Salesforce access token.
+  org login device           Authorize an org using a device code.
+  org login jwt              Log in to a Salesforce org using a JSON web token (JWT).
+  org login sfdx-url         Authorize an org using a Salesforce DX authorization URL stored in a file.
+  org login web              Log in to a Salesforce org using the web server flow.
+```
 
 ### Guidelines
 
