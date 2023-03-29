@@ -39,12 +39,3 @@ This is a growing list of core Salesforce CLI actions. The more unified we can b
 |`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
 |`validate`|Confirming something with remote data|`sf project deploy validate`|
 |`which`|??Show which resource version is installed and where|`sf plugin which`|
-
-### Do we still need
-| Action | Description | Example |
-| :--- |:--- |:--- |
-|`audit`|??|`dev audit messages `|
-|`convert`|??|`dev convert messages `|
-|`inspect`|?? can we use display?|``|
-|`store`|??|``|
-|`verify`|?? Verify vs Validate|``|
