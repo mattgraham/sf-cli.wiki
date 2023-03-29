@@ -1,6 +1,4 @@
-The base `Sf` command class exposes a [`prompt` method](https://salesforcecli.github.io/sf-plugins-core/classes/sfcommand.html#prompt) that allows you to prompt users for information.
-
-Interactive commands are a powerful way to develop a great experience for your users. But keep these general guidelines in mind when implementing prompts.
+Interactive commands are a powerful way to develop a great experience for your users. It is our goal to make the CLI approachable to all users and interactivity helps make this possible. Keep these general guidelines in mind when implementing interactive prompts.
 
 ### Ask as Few Questions as Possible
 
@@ -14,5 +12,6 @@ If you implement a prompt on a command that supports `--json`, the resulting JSO
 
 We recommend one of the following:
 
-- Develop commands that are either interactive or scriptable (support `--json`), but not both. In other words, if you plan for a command to be interactive, then disable the `--json` flag by setting `enableJsonFlag = false` on the command class that extends `Sf` command.
-- If you require a command that is both interactive and scriptable, then add flags that supply the same information gathered by the interactive prompt. You must use `this.jsonEnabled` before starting the prompt so that you don't accidentally prompt the user when they provide the `--json` flag.
+* Develop commands that are either interactive or scriptable (support `--json`), but not both. In other words, if you plan for a command to be interactive, then disable the `--json` flag by setting `enableJsonFlag = false` on the command class that extends `Sf` command.
+
+* If you require a command that is both interactive and scriptable, then add flags that supply the same information gathered by the interactive prompt. You must use `this.jsonEnabled` before starting the prompt so that you don't accidentally prompt the user when they provide the `--json` flag.
