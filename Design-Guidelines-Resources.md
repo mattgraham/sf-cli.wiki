@@ -5,7 +5,7 @@ Often times when left out a prompt will request the missing (if needed) resource
 ```
 $ sf org login
 $ Which of these commands do you mean (Use arrow keys)
-͕→ org login access-token     Authorize an org using an existing Salesforce access token.
+→ org login access-token     Authorize an org using an existing Salesforce access token.
   org login device           Authorize an org using a device code.
   org login jwt              Log in to a Salesforce org using a JSON web token (JWT).
   org login sfdx-url         Authorize an org using a Salesforce DX authorization URL stored in a file.
