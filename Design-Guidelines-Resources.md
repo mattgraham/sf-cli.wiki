@@ -14,11 +14,12 @@ $ Which of these commands do you mean (Use arrow keys)
 
 ### Guidelines
 
-* Resources are nouns
 * Resources are optional
+* Resources are nouns
 
 ### Good Examples
 
-* `sf org login jwt`
-* `sf org login web`
-* `sf apex generate class`
+* <code> sf org create <b>sandbox</b></code>
+* <code> sf org login <b>jwt</b></code>
+* <code> sf apex generate <b>class</b></code>
+* <code> sf cmdt create <b>record</b></code>
