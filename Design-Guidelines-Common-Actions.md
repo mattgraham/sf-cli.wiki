@@ -1,18 +1,18 @@
-This is a growing list of core Salesforce CLI actions. The more unified we can be with this vocabulary the more consisent the CLI will feel to the end user.
+We recommend that you use these core Salesforce CLI actions when possible. Consistent vocabulary creates a consistent user experience and reduces the cognitive load for Salesforce CLI users. 
 
 | Action | Description | Example |
 | :--- |:--- |:--- |
 |`alias`|:question: We are treating this as a topic/subtopic more than an action|`sf org alias set`|
-|`assign`|Associate something with user|`org assign permset`|
-|`clone`|Clone from remote server|`sf org clone sandbox`|
-|`create`|Create a new resource externally on the server. |`sf org create sandbox`|
-|`delete`|Delete a resource externally on the server.|`sf org delete scratch`|
-|`deploy`|Deploy local source code to an environment|`sf project deploy start`|
-|`describe`|:question: |`sf sobject describe`|
-|`display`|Outputs more extensive information, such as multiple tables, long text, etc.|`sf org display -o`|
-|`execute`|You `run` tests, but `execute` code. |`sf apex execute`|
-|`export`|Export data from an org and or data store to one or more local files.|`sf data export tree`|
-|`generate`|Generate file/folder scaffolding on the local machine. |`sf apex generate class`|
+|`assign`|Associate something with the user.|`sf org assign permset`|
+|`clone`|:question: We don't currently use this action in `sf`. (Clone something from a remote server.)|No current example|
+|`create`|Create a new resource on a remote server. |`sf org create sandbox`|
+|`delete`|Delete a resource from a remote server.|`sf org delete scratch`|
+|`deploy`|Deploy local source code to an environment.|`sf project deploy start`|
+|`describe`|Get information that describes a resource, such as metadata about a standard object. |`sf sobject describe`|
+|`display`|Output more extensive information, such as multiple tables, long text, and so on.|`sf org display`|
+|`execute`|:question: We don't currently use this action in `sf`. (You `run` tests, but `execute` code.)|No current example|
+|`export`|Export data from an org or data store to one or more local files.|`sf data export tree`|
+|`generate`|Generate files on the local computer for scaffolding new code, such as Apex classes. |`sf apex generate class`|
 |`get`|Retrieve and display a single record.|`sf data get record`|
 |`import`|Import data into an org and or data store.|`sf data import tree`|
 |`insert`|:question: |`sf cmdt insert record`|
