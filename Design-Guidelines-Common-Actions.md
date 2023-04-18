@@ -10,32 +10,32 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 |`deploy`|Deploy local source code to an environment.|`sf project deploy start`|
 |`describe`|Get information that describes a resource, such as metadata about a standard object. |`sf sobject describe`|
 |`display`|Output more extensive information, such as multiple tables, long text, and so on.|`sf org display`|
-|`execute`|:question: We don't currently use this action in `sf`. (You `run` tests, but `execute` code.)|No current example|
+|`execute`|:question: We don't currently use this action in `sf`. |No current example|
 |`export`|Export data from an org or data store to one or more local files.|`sf data export tree`|
 |`generate`|Generate files on the local computer for scaffolding new code, such as Apex classes. |`sf apex generate class`|
 |`get`|Retrieve and display a single record.|`sf data get record`|
 |`import`|Import data into an org and or data store.|`sf data import tree`|
 |`insert`|:question: Insert a record. |`sf cmdt insert record`|
-|`install`|Adding external resource to local sf|`sf plugin install`|
-|`link`|Links an resource into the CLI for development.|`sf plugin link`|
-|`list`|Outputs single column of data or name/value pairs|`sf org list`|
-|`log`|Log output for an environment|`sf org log`|
-|`login`|Commands to log in to an environment|`sf org login web`|
-|`logout`|Commands to log out of an environment|`sf org logout`|
+|`install`|Add an external resource, such as a plugin, to a local Salesforce CLI installation.|`sf plugins install`|
+|`link`|Link a resource, such as plugin, into a local Salesforce CLI for development.|`sf plugins link`|
+|`list`|Output a single column of data or name-value pairs.|`sf org list`|
+|`log`|Log output for an environment.|`sf env log`|
+|`login`|Log in to an environment.|`sf org login web`|
+|`logout`|Log out of an environment.|`sf org logout`|
 |`open`|Open an environment in a web browser.|`sf org open`|
-|`promote`|:question:  Advance resource in ... (pipeline/package..)|`sf package promote`|
-|`publish`|:question: Publish an Experience Builder site to make it live.|`sf community publish`|
-|`query`|Execute a data store query.|`sf data query start`|
-|`report`|Check the status of a deploy operation.|`sf project deploy report`|
-|`resume`|Continue job previously started. (All jobs with resume will be given id)|`sf project deploy resume`|
-|`retrieve`|Retrieve local source code from an environment|`sf project retrieve start`|
-|`run`|You `run` tests, but `execute` code. |`sf apex run test`|
-|`set`|Set local or global configuration variables|`sf org alias set`|
-|`tail`|Stream log output|`sf org log tail`|
-|`unset`|Unset local or global configuration variables|`sf org alias unset`|
-|`uninstall`|Removing external resource to local sf|`sf plugin uninstall`|
-|`unlink`|Unlinks an resource into the CLI for development.|`sf plugin unlink`|
-|`update`|Get most recent version of resource|`sf plugins update`|
-|`upsert`|Update existing data if exists, and insert a new if doesn't|`sf data upsert bulk`|
-|`validate`|Confirming something with remote data|`sf project deploy validate`|
-|`which`|:question: Show which resource version is installed and where|`sf plugin which`|
+|`promote`|:question:  Advance a resource in a release or workflow pipeline.|`sf package version promote`|
+|`publish`|:question: Publish something, such as an Experience Builder site, to make it live.|`sf community publish`|
+|`query`|Execute a data store query.|`sf data query`|
+|`report`|Check the status of an operation, such as a deployment.|`sf project deploy report`|
+|`resume`|Continue a job that was previously started. All jobs that can be resumed are given an ID.|`sf project deploy resume`|
+|`retrieve`|Retrieve local source code from an environment.|`sf project retrieve start`|
+|`run`|Execute code or tests, such as Apex classes. |`sf apex run`|
+|`set`|Set local or global configuration variables.|`sf alias set`|
+|`tail`|Stream log output.|`sf apex tail log`|
+|`unset`|Unset local or global configuration variables.|`sf alias unset`|
+|`uninstall`|Remove external resource from a local Salesforce CLI installation. |`sf plugins uninstall`|
+|`unlink`|Unlink a resource from a local Salesforce CLI installation.|`sf plugins unlink`|
+|`update`|Get the most recent version of a resource.|`sf plugins update`|
+|`upsert`|Update existing data if exists, and insert a new one if doesn't.|`sf data upsert bulk`|
+|`validate`|Validate something, such as a deployment or retrieval, without actually executing it.|`sf project deploy validate`|
+|`which`|Show which resource, such as a plugin, another resource, such as a command, belongs to. |`sf which`|
