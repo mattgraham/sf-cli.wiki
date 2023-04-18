@@ -15,7 +15,7 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 |`generate`|Generate files on the local computer for scaffolding new code, such as Apex classes. |`sf apex generate class`|
 |`get`|Retrieve and display a single record.|`sf data get record`|
 |`import`|Import data into an org and or data store.|`sf data import tree`|
-|`insert`|:question: |`sf cmdt insert record`|
+|`insert`|:question: Insert a record. |`sf cmdt insert record`|
 |`install`|Adding external resource to local sf|`sf plugin install`|
 |`link`|Links an resource into the CLI for development.|`sf plugin link`|
 |`list`|Outputs single column of data or name/value pairs|`sf org list`|
