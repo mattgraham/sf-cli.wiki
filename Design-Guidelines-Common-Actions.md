@@ -2,7 +2,7 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 
 | Action | Description | Example |
 | :--- |:--- |:--- |
-|`alias`|:question: We are treating this as a topic/subtopic more than an action|`sf org alias set`|
+|`alias`|:question: We are treating this as a topic/subtopic more than an action|`sf alias set`|
 |`assign`|Associate something with the user.|`sf org assign permset`|
 |`clone`|:question: We don't currently use this action in `sf`. (Clone something from a remote server.)|No current example|
 |`create`|Create a new resource on a remote server. |`sf org create sandbox`|
