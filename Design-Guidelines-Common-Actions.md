@@ -2,7 +2,6 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 
 | Action | Description | Example |
 | :--- |:--- |:--- |
-|`alias`|:question: We are treating this as a topic/subtopic more than an action|`sf alias set`|
 |`assign`|Associate something with the user.|`sf org assign permset`|
 |`clone`|:question: We don't currently use this action in `sf`. (Clone something from a remote server.)|No current example|
 |`create`|Create a new resource on a remote server. |`sf org create sandbox`|
@@ -15,7 +14,7 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 |`generate`|Generate files on the local computer for scaffolding new code, such as Apex classes. |`sf apex generate class`|
 |`get`|Retrieve and display a single record.|`sf data get record`|
 |`import`|Import data into an org and or data store.|`sf data import tree`|
-|`insert`|:question: Insert a record. |`sf cmdt insert record`|
+|`insert`|Insert a piece of data, such as a record. |`sf cmdt insert record`|
 |`install`|Add an external resource, such as a plugin, to a local Salesforce CLI installation.|`sf plugins install`|
 |`link`|Link a resource, such as plugin, into a local Salesforce CLI for development.|`sf plugins link`|
 |`list`|Output a single column of data or name-value pairs.|`sf org list`|
@@ -23,8 +22,8 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 |`login`|Log in to an environment.|`sf org login web`|
 |`logout`|Log out of an environment.|`sf org logout`|
 |`open`|Open an environment in a web browser.|`sf org open`|
-|`promote`|:question:  Advance a resource in a release or workflow pipeline.|`sf package version promote`|
-|`publish`|:question: Publish something, such as an Experience Builder site, to make it live.|`sf community publish`|
+|`promote`|Advance a resource in a release or workflow pipeline.|`sf package version promote`|
+|`publish`|Publish something, such as an Experience Builder site, to make it live.|`sf community publish`|
 |`query`|Execute a data store query.|`sf data query`|
 |`report`|Check the status of an operation, such as a deployment.|`sf project deploy report`|
 |`resume`|Continue a job that was previously started. All jobs that can be resumed are given an ID.|`sf project deploy resume`|
