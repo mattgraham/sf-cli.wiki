@@ -1,6 +1,6 @@
-Resources are the qualifing noun that the action acts upon. Resources are optional and used only when necessary/ For example, in the command `sf apex generate class` the resource `class` qualifies what the command `apex generate` will generate. In addition `sf org login jwt` the resource `jwt` is the qualifying type of login that will take place.
+Resources are the qualifing noun that the action acts upon. Resources are optional and used only when necessary. For example, in the command `sf apex generate class`, the resource `class` qualifies what the command `apex generate` will generate.  In the command `sf org login jwt`, the resource `jwt` is the qualifying type of login that will take place.
 
-Often times when left out a prompt will request the missing (if needed) resource. For example that same command,
+In many of the core Salesforce CLI commands, if a required resource is missing, the command prompts for it. For example:
 
 ```
 $ sf org login
@@ -14,8 +14,8 @@ $ Which of these commands do you mean (Use arrow keys)
 
 ### Guidelines
 
-* Resources are optional
-* Resources are nouns
+* Resources are optional.
+* Resources are nouns.
 
 ### Good Examples
 
