@@ -12,6 +12,12 @@ The standard grammatical structure for an `sf` command is:
 
 Each of these taxonomic elements has its own rules, but in all cases, the most important rule is that the command structure feels consistent. If necessary, break other rules to achieve the goal of consistency.
 
+Examples:
+
+* `sf org login web --set-default-dev-hub`
+* `sf apex generate class --name MyClass --output-dir force-app/main/default/classes`
+* `sf project deploy start --metadata ApexClass`
+
 # General Guidelines
 
 Core Salesforce CLI commands follow these general guidelines; specific naming guidelines for topics, commands, and flags are discussed later. 
