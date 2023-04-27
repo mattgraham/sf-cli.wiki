@@ -3,7 +3,6 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 | Action | Description | Example |
 | :--- |:--- |:--- |
 |`assign`|Associate something with the user.|`sf org assign permset`|
-|`clone`|:question: We don't currently use this action in `sf`. (Clone something from a remote server.)|No current example|
 |`create`|Create a new resource on a remote server. |`sf org create sandbox`|
 |`delete`|Delete a resource from a remote server.|`sf org delete scratch`|
 |`deploy`|Deploy local source code to an environment.|`sf project deploy start`|
