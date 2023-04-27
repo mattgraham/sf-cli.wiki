@@ -49,6 +49,4 @@ Finally, these are reserved flag names:
 
 # Arguments
 
-:question: Does this little section also cover varargs (i.e. `sf command this=that`)? or are "positional arguments" the same thing?  In any case, we should mention somewhere (probably here) that we also avoid varargs _except_ in the `alias` and `config` commands. 
-
-The core Salesforce CLI commands avoid the usage of positional arguments and instead opt for flags, which are more specific and don't depend on the user providing them in the correct order.
+The core Salesforce CLI commands avoid the usage of positional arguments / varargs and instead opt for flags. We beleive flags are more specific and don't depend on the user providing them in the correct order.
