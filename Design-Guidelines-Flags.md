@@ -16,7 +16,6 @@ And not this way:
 * We recommend that all long flag names are lowercase and use kebab-case (as opposed to camelCase or PascalCase) so that your commands are consistent with the rest of the Salesforce CLI. For example, use `--no-prompt` and not `--noPrompt`. 
 * You can specify flags in any order as long as they come after the command. 
 * JSON output of the command shouldn't change based on the flags.
-* Avoid creating non-trivial subgroups of flags. :question: This is a double negative, thus confusing. I think it also reads as "Do create trivial subgroups of flags."  which is probably not what you meant.  Can you rewrite?  
 
 Consider these ideas when naming your flag:
 
