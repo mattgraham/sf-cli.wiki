@@ -8,7 +8,6 @@ We recommend that you use these core Salesforce CLI actions when possible. Consi
 |`deploy`|Deploy local source code to an environment.|`sf project deploy start`|
 |`describe`|Get information that describes a resource, such as metadata about a standard object. |`sf sobject describe`|
 |`display`|Output more extensive information, such as multiple tables, long text, and so on.|`sf org display`|
-|`execute`|:question: We don't currently use this action in `sf`. |No current example|
 |`export`|Export data from an org or data store to one or more local files.|`sf data export tree`|
 |`generate`|Generate files on the local computer for scaffolding new code, such as Apex classes. |`sf apex generate class`|
 |`get`|Retrieve and display a single record.|`sf data get record`|
