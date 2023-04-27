@@ -1,6 +1,4 @@
 
-## :exclamation: This section needs more examples
-
 - `--async` Flag for events that are long running and happening on server level.  
     - Example: ``` sf env create sandbox --async ```
     - Example: `sf data query --async`
